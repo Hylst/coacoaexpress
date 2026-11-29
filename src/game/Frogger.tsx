@@ -1253,7 +1253,7 @@ export default function Frogger() {
     <div 
       ref={containerRef}
       className="min-h-screen bg-gradient-to-b from-gray-950 via-gray-900 to-black flex flex-col items-center justify-center select-none p-2 font-mono"
-      style={{ touchAction: 'none' }}
+      style={{ touchAction: 'pinch-zoom' }}
     >
       {/* Elegantly styled Top Title */}
       <div className="mb-3 text-center">
